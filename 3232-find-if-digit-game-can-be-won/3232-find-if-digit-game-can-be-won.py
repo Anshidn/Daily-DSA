@@ -1,17 +1,15 @@
 class Solution:
     def canAliceWin(self, nums: List[int]) -> bool:
-        single = 0
-        double = 0
+        a=0
+        b=0
         for i in range(len(nums)):
-            if nums[i] <10:
-                single += nums[i]
-                print(single)
+            if nums[i] <=9:
+                a+=nums[i]
             else:
-                double += nums[i]
-
-        if single < double:
-            return True
-        elif single > double:
-            return True
-        else:
+                b+=nums[i]
+        if a == b:
             return False
+        else:
+            return True
+                            
+            
