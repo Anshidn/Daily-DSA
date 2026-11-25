@@ -1,5 +1,5 @@
 class Solution:
-    def missingNumber(self, nums: List[int]) -> int:
-        for num in range(len(nums)+1):
-            if num not in nums:
-                return num
+    def missingNumber(self, nums: list[int]) -> int:
+        for i in range(len(nums)+1):
+            if i not in nums:
+                return i
