@@ -1,6 +1,6 @@
 class Solution:
-    def findFinalValue(self, nums: List[int], original: int) -> int:
-        for i in range(len(nums)):
+    def findFinalValue(self, nums: list[int], original: int) -> int:
+        for i in nums:
             if original in nums:
-                original= original * 2
+                original=2*original
         return original
